@@ -1,7 +1,7 @@
 body{
         font-family:"Press Start 2P",cursive;
     color: #eee;
-    background-color: #222;
+    background-color: #7c3e74;
     /* background-color: #60b347; */
 }
 header{
@@ -69,7 +69,7 @@ main{
     width: 15rem;
     text-align: center;
     border-radius: 10px;
-    background-color: #222;
+    background-color: #b371aa;
     border: 5px solid #eee;
     color: #eee;
     font-family: inherit;
@@ -91,12 +91,12 @@ main{
 @media(max-width:393px){
     header h1{
             font-size: 2rem;
-    /* text-align: center; */
+
     right: 5rem;
     top: 5rem;
     }
     .between{
-        right: -5px;
+    
     font-size: 1rem;
     }
     .btn-again{
@@ -117,6 +117,6 @@ main{
     align-items: center;
     }
     .right{
-            font-size: 1.5rem;
+            font-size: 1.3rem;
     }
 }
