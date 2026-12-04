@@ -1,0 +1,122 @@
+body{
+        font-family:"Press Start 2P",cursive;
+    color: #eee;
+    background-color: #222;
+    /* background-color: #60b347; */
+}
+header{
+    height: 35vh;
+    position: relative;
+    border-bottom: 7px solid #eee;
+}
+header h1{
+   font-size: 4rem;
+   text-align: center;
+   left:25%;
+   top:10%;
+   position: absolute;
+}
+.between{
+    position:absolute;
+    right: 1rem;
+    font-size: 1.4rem;
+}
+.btn-again{
+    padding: 1rem 3rem;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+.number{
+  position:absolute;
+    top: 80%;
+    width: 150px;
+    height: 100px;
+    background-color: #eee;
+    left: 45%;
+    color: #222;
+    text-align: center;
+    font-size: 5rem;
+    font-weight: bold;
+    border-radius: 10px
+}
+main{
+        height: 65vh;
+    color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.left{
+    width: 52rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.right{
+    width: 52rem;
+    font-size: 2rem;
+}
+.guess{
+    padding: 1rem 0.5rem;
+    border: none;
+    display: block;
+    font-size: 3rem;
+    width: 15rem;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #222;
+    border: 5px solid #eee;
+    color: #eee;
+    font-family: inherit;
+}
+.btn-check{
+    border-radius: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 20px;
+    padding: 1.5rem 4rem;
+    border: none;
+    background-color: #eee;
+    color: #222;
+}
+
+
+
+@media(max-width:393px){
+    header h1{
+            font-size: 2rem;
+    /* text-align: center; */
+    right: 5rem;
+    top: 5rem;
+    }
+    .between{
+        right: -5px;
+    font-size: 1rem;
+    }
+    .btn-again{
+        font-size: 1rem;
+    }
+    .number{
+            margin-left: -40px;
+
+    }
+    .guess{
+        width: 5rem;
+    }
+    .btn-check{
+        width: 5rem;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    .right{
+            font-size: 1.5rem;
+    }
+}
